@@ -1,0 +1,4 @@
+ft_checkpoint
+checkpoint_rank_*.dat
+*.o
+*.pdf
